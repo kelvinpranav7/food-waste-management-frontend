@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard | Food Waste Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>FWM</h2>
+   <ul>
+  <li class="active" data-page="home">Dashboard</li>
+  <li data-page="food">Food Listings</li>
+  <li data-page="requests">Requests</li>
+  <li data-page="verify">Trust Verification</li>
+  <li id="logoutBtn">Logout</li>
+</ul>
+
+  </aside>
+
+  <!-- Main Content -->
+ <main class="main-content">
+  <h1 id="pageTitle">Dashboard</h1>
+
+  <div id="home" class="page active-page">
+    <p>Welcome to the Food Waste Management Dashboard.</p>
+  </div>
+
+  <div id="food" class="page">
+    <h2>Food Listings</h2>
+    <p>List of available food will appear here.</p>
+  </div>
+
+  <div id="requests" class="page">
+    <h2>Requests</h2>
+    <p>Requests from trusts will appear here.</p>
+  </div>
+
+  <div id="verify" class="page">
+    <h2>Trust Verification</h2>
+    <p>Admin verifies trusted NGOs here.</p>
+  </div>
+</main>
+
+
+    <!-- Table -->
+    <div class="table-container">
+      <h2>Recent Food Listings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Hotel / Hall</th>
+            <th>Food Type</th>
+            <th>Quantity</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Green Leaf Hotel</td>
+            <td>Veg</td>
+            <td>30 Plates</td>
+            <td class="status available">Available</td>
+          </tr>
+          <tr>
+            <td>SSS Function Hall</td>
+            <td>Mixed</td>
+            <td>50 Plates</td>
+            <td class="status collected">Collected</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <script src="app.js"></script>
+
+
+</body>
+</html>
